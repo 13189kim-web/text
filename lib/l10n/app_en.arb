@@ -1,0 +1,69 @@
+{
+  "@@locale": "en",
+  "appName": "Document Editor",
+  "editor": "Editor",
+  "batchReplace": "Batch Replace",
+  "josaCorrection": "Josa Correction",
+  "history": "History",
+  "templates": "Templates",
+  "settings": "Settings",
+  "find": "Find",
+  "replace": "Replace",
+  "replaceAll": "Replace All",
+  "save": "Save",
+  "saveAs": "Save As",
+  "open": "Open",
+  "new": "New",
+  "undo": "Undo",
+  "redo": "Redo",
+  "cancel": "Cancel",
+  "apply": "Apply",
+  "preview": "Preview",
+  "scan": "Scan",
+  "delete": "Delete",
+  "edit": "Edit",
+  "add": "Add",
+  "close": "Close",
+  "selectAll": "Select All",
+  "deselectAll": "Deselect All",
+  "noMatches": "No matches found",
+  "matchesFound": "{count} matches found",
+  "@matchesFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "replacementsCount": "{count} replacements",
+  "@replacementsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctionsFound": "{count} corrections found",
+  "@correctionsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allCorrect": "All josa usages are correct",
+  "unsavedChanges": "Unsaved Changes",
+  "unsavedChangesMessage": "You have unsaved changes. Do you want to save before continuing?",
+  "discard": "Discard",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "fontSize": "Font Size",
+  "lineNumbers": "Line Numbers",
+  "autoSave": "Auto-save",
+  "about": "About",
+  "version": "Version",
+  "resetSettings": "Reset Settings"
+}
